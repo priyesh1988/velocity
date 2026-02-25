@@ -1,6 +1,6 @@
 
 # 🚀 Velocity Platform
-### AI-Native Multi-Tenant Delivery Control Plane (Series-A Ready)
+### AI-Native Multi-Tenant Delivery Control Plane
 
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-Production-blue)
 ![MultiTenant](https://img.shields.io/badge/SaaS-MultiTenant-green)
