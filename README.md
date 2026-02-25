@@ -1,5 +1,5 @@
 
-# 🚀 VelocityOS Platform Edition
+# 🚀 Velocity Platform
 ### AI-Native Multi-Tenant Delivery Control Plane (Series-A Ready)
 
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-Production-blue)
